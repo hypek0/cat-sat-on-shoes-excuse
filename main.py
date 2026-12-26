@@ -1,13 +1,13 @@
-# Write a short cat shoe excuse to the entry file.
+# A timed excuse about Miso, cold boots, and being late.
 from pathlib import Path
 
 
 def main():
     fragments = [
-        "Sorry, Ben — ",
-        "Miso sat on both shoes at 8:47, ",
-        "stared through three apologies, ",
-        "and now my warmest footwear has a landlord.",
+        "Sorry, Dana, at 8:47: ",
+        "Miso ignored 3 treats and 2 apologies; ",
+        "I wore cold boots for 6 minutes; ",
+        "now the cat’s late, waiting for me to move.",
     ]
     text = "".join(fragments)
     assert 1 <= len(text) <= 159, len(text)
